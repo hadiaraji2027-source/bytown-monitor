@@ -1,0 +1,2 @@
+Q1: We only need one check in this lab because we want to see the problem quickly. In a real network, we should check more than once to avoid false alerts.
+Q2: I stopped the web server, so both services stopped working. This shows that one problem can cause more than one alert.
